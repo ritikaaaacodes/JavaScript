@@ -8,3 +8,5 @@ console.log(gameName[0]);
 const newString= gameName.substring(0,3);
 console.log(newString);
 
+const anotherString = gameName.slice(-5, 1);
+console.log(anotherString);
